@@ -1,1 +1,23 @@
-# Welcome to my wiki page
+### April 26 2022
+ Woking on iterations for job2mapper.
+### April 25 2022
+ Working  on implementation for job2 mapper and updater.
+### April 23 2022 
+  Working on job2 mapper and job2 updater.
+### April 21 2022
+  Working on new class DoFn class with job1 finalizer and created groupbykey logic.
+### April 20 2022
+  Created separate package with unique name and updated rankpage and votingpage with variables.
+### April 18 2022
+  Created voting page and rankpage.
+### April 15 2022
+  Created wordcountbeam project with the help of apache beam java quickstart.
+### April 1 2022
+  Created own workspace from the group repository with readme.md file and created wiki page to write worklog.
+### March 17 2022
+  Initially started our project with Beam-Dataproc-java.
+
+
+
+
+
