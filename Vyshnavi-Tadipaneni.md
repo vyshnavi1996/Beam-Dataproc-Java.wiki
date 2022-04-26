@@ -1,11 +1,11 @@
 ### April 26 2022
- Woking on iterations for job2mapper.
+  Worked on implementation for job2 mapper and updater and successfully completed.
 ### April 25 2022
- Working  on implementation for job2 mapper and updater.
+ Worked on implementation for job2 mapper and updater.
 ### April 23 2022 
-  Working on job2 mapper and job2 updater.
+  Worked on job2 mapper and job2 updater.
 ### April 21 2022
-  Working on new class DoFn class with job1 finalizer and created groupbykey logic.
+  Worked on new class DoFn class with job1 finalizer method and created groupbykey logic.
 ### April 20 2022
   Created separate package with unique name and updated rankpage and votingpage with variables.
 ### April 18 2022
