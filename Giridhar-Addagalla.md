@@ -1,11 +1,11 @@
 ### April 29 2022
- Worked on implementation part for job3 and successfully completed it.
+ implementation part for job3 and successfully completed it.
 ### April 26 2022
-  Worked on implementation for job2 mapper and updater and successfully completed.
+  implementation for job2 mapper and updater and successfully completed.
 ### April 25 2022
- Worked on implementation for job2 mapper and updater.
+ implementation for job2 mapper and updater.
 ### April 23 2022 
-  Worked on job2 mapper and job2 updater.
+  job2 mapper and job2 updater.
 ### April 21 2022
   Worked on new class DoFn class with job1 finalizer method and created group by key logic.
 ### April 20 2022
